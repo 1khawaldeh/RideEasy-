@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/Payment"
+android:icon="@drawable/payment2"
+        android:title="Payment" />
+    <item
+        android:id="@+id/support"
+        android:icon="@drawable/sup_center"
+        android:title="Support Center" />
+    <item
+        android:icon="@drawable/help"
+        android:id="@+id/help"
+        android:title="Help" />
+    <item
+        android:icon="@drawable/share"
+        android:id="@+id/share"
+        android:title="Share" />
+    <item
+        android:icon="@drawable/setting"
+        android:id="@+id/setting"
+        android:title="Setting" />
+    <item
+        android:icon="@drawable/log"
+        android:id="@+id/logout"
+        android:title="Log Out" />
+
+
+
+
+
+</menu>

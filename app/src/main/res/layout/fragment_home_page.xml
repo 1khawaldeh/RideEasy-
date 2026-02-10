@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/fragment_home"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".HomeFragment">
+
+
+
+    <androidx.drawerlayout.widget.DrawerLayout
+        android:id="@+id/main_drawer_layout"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:visibility="visible"
+        tools:context=".MainActivity">
+
+        <!-- Main content (including home_page) -->
+        <androidx.drawerlayout.widget.DrawerLayout
+            android:id="@+id/cat_menu"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:visibility="visible"
+            tools:openDrawer="start">
+
+            <FrameLayout
+                android:id="@+id/content_frame"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent">
+
+                <include layout="@layout/home_page" />
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent">
+
+                    <com.google.android.material.bottomnavigation.BottomNavigationView
+                        android:id="@+id/bottomNavigationView"
+                        android:layout_width="418dp"
+                        android:layout_height="120dp"
+                        android:background="@drawable/backgrond"
+                        app:itemPaddingTop="30dp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:menu="@menu/bottom_nav_menu"
+                        tools:ignore="MissingConstraints">
+
+
+                        <FrameLayout
+                            android:layout_width="match_parent"
+                            android:layout_height="match_parent">
+
+                            <androidx.constraintlayout.widget.ConstraintLayout
+                                android:layout_width="match_parent"
+                                android:layout_height="match_parent"
+                                android:visibility="visible">
+
+                                <LinearLayout
+                                    android:layout_width="415dp"
+                                    android:layout_height="118dp"
+                                    android:orientation="horizontal"
+                                    app:layout_constraintTop_toTopOf="parent"
+                                    tools:layout_editor_absoluteX="-4dp">
+
+                                    <androidx.constraintlayout.widget.ConstraintLayout
+                                        android:layout_width="match_parent"
+                                        android:layout_height="120dp">
+
+                                        <ImageView
+                                            android:id="@+id/imageView21"
+                                            android:layout_width="0dp"
+                                            android:layout_height="67dp"
+                                            android:layout_marginEnd="54dp"
+                                            app:layout_constraintBottom_toBottomOf="parent"
+                                            app:layout_constraintEnd_toStartOf="@+id/imageView22"
+                                            app:layout_constraintStart_toEndOf="@+id/imageView20"
+                                            app:layout_constraintTop_toTopOf="parent"
+                                            app:srcCompat="@drawable/asset_1" />
+
+                                        <ImageView
+                                            android:id="@+id/imageView20"
+                                            android:layout_width="0dp"
+                                            android:layout_height="66dp"
+                                            android:layout_marginStart="40dp"
+                                            android:layout_marginEnd="56dp"
+                                            app:layout_constraintBottom_toBottomOf="parent"
+                                            app:layout_constraintEnd_toStartOf="@+id/imageView21"
+                                            app:layout_constraintStart_toStartOf="parent"
+                                            app:layout_constraintTop_toTopOf="parent"
+                                            app:srcCompat="@drawable/asset_7" />
+
+                                        <ImageView
+                                            android:id="@+id/imageView22"
+                                            android:layout_width="0dp"
+                                            android:layout_height="67dp"
+                                            android:layout_marginEnd="32dp"
+                                            app:layout_constraintBottom_toBottomOf="parent"
+                                            app:layout_constraintEnd_toEndOf="parent"
+                                            app:layout_constraintStart_toEndOf="@+id/imageView21"
+                                            app:layout_constraintTop_toTopOf="parent"
+                                            app:srcCompat="@drawable/asset_10" />
+
+                                    </androidx.constraintlayout.widget.ConstraintLayout>
+
+                                </LinearLayout>
+
+                            </androidx.constraintlayout.widget.ConstraintLayout>
+                        </FrameLayout>
+                    </com.google.android.material.bottomnavigation.BottomNavigationView>
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </FrameLayout>
+
+            <com.google.android.material.navigation.NavigationView
+                android:id="@+id/nav_view_cat_menu"
+                android:layout_width="343dp"
+                android:layout_height="915dp"
+                android:layout_gravity="start"
+                android:visibility="invisible"
+                app:headerLayout="@layout/category" />
+
+        </androidx.drawerlayout.widget.DrawerLayout>
+
+        <!-- NavigationView for main (Right) -->
+        <com.google.android.material.navigation.NavigationView
+            android:id="@+id/nav_view_main"
+            android:layout_width="343dp"
+            android:layout_height="915dp"
+            android:layout_gravity="end"
+            android:layoutDirection="rtl"
+            android:visibility="invisible"
+            app:headerLayout="@layout/dower_hedar"
+            app:itemHorizontalPadding="20dp"
+            app:itemIconPadding="40dp"
+            app:itemIconSize="30dp"
+            app:itemIconTint="#9D9B9B"
+            app:itemTextAppearance="@style/TextAppearance.AppCompat.Medium"
+            app:itemTextColor="#979797"
+            app:itemVerticalPadding="20dp"
+            app:menu="@menu/drawer_items" />
+
+
+    </androidx.drawerlayout.widget.DrawerLayout>
+
+</FrameLayout>
